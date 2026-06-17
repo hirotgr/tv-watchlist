@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>TradingView Watchlist Popup Options</title>
+    <link rel="stylesheet" href="options.css">
+  </head>
+  <body>
+    <main>
+      <h1>TradingView Watchlist Popup</h1>
+      <label for="popupWidth">Popup window width</label>
+      <div class="field-row">
+        <input id="popupWidth" type="number" min="240" max="800" step="1">
+        <span>px</span>
+      </div>
+      <label for="popupHeight">Popup window initial height</label>
+      <div class="field-row">
+        <input id="popupHeight" type="number" min="400" max="1400" step="1">
+        <span>px</span>
+      </div>
+      <p>
+        The width is fixed after the Watchlist crop is ready. The height is used when opening or reloading the popup, but remains resizable.
+      </p>
+      <div class="actions">
+        <button id="saveButton" type="button">Save</button>
+        <button id="resetButton" type="button">Reset</button>
+      </div>
+      <div id="status" role="status" aria-live="polite"></div>
+    </main>
+    <script src="options.js"></script>
+  </body>
+</html>

@@ -1,0 +1,58 @@
+html.tvwl-popup-html,
+html.tvwl-popup-html body.tvwl-popup {
+  width: 100vw !important;
+  height: 100vh !important;
+  min-width: 0 !important;
+  overflow: hidden !important;
+  background: #0f0f0f !important;
+}
+
+body.tvwl-popup {
+  position: fixed !important;
+  inset: 0 !important;
+}
+
+body.tvwl-popup .js-rootresizer__contents {
+  z-index: 2147483647 !important;
+}
+
+body.tvwl-popup .layout__area--right,
+body.tvwl-popup [data-name="widgetbar-wrap"],
+body.tvwl-popup [data-name="widgetbar-pages-with-tabs"],
+body.tvwl-popup .widgetbar-pagescontent,
+body.tvwl-popup .widgetbar-page.active,
+body.tvwl-popup [data-test-id-widget-type="watchlist"],
+body.tvwl-popup .widgetbar-widget-watchlist {
+  z-index: 2147483646 !important;
+}
+
+body.tvwl-popup [data-name="right-toolbar"] {
+  display: none !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
+
+body.tvwl-popup .widgetbar-widget:not(.widgetbar-widget-watchlist):not([data-test-id-widget-type="watchlist"]) {
+  display: none !important;
+}
+
+body.tvwl-popup [data-test-id-widget-type="watchlist"] .widgetbar-widgetbody,
+body.tvwl-popup .widgetbar-widget-watchlist .widgetbar-widgetbody {
+  width: 100vw !important;
+  min-width: 100vw !important;
+  max-width: 100vw !important;
+  height: calc(100vh - 48px) !important;
+  overflow: hidden !important;
+}
+
+body.tvwl-popup [data-test-id-widget-type="watchlist"] [data-name="symbol-list-wrap"],
+body.tvwl-popup [data-test-id-widget-type="watchlist"] [data-name="tree"],
+body.tvwl-popup .widgetbar-widget-watchlist [data-name="symbol-list-wrap"],
+body.tvwl-popup .widgetbar-widget-watchlist [data-name="tree"] {
+  width: 100vw !important;
+  min-width: 100vw !important;
+  max-width: 100vw !important;
+  height: calc(100vh - 76px) !important;
+  overflow-x: hidden !important;
+  overflow-y: auto !important;
+}

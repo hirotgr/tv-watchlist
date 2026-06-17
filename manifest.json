@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "TradingView Watchlist Popup",
+  "version": "0.1.0",
+  "description": "Open the TradingView watchlist panel in a dedicated popup window.",
+  "action": {
+    "default_title": "Open TradingView Watchlist"
+  },
+  "options_page": "options.html",
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": [
+    "debugger",
+    "scripting",
+    "storage",
+    "tabs"
+  ],
+  "host_permissions": [
+    "https://www.tradingview.com/*"
+  ]
+}
